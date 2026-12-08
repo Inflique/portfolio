@@ -1,12 +1,13 @@
+<!DOCTYPE html>
 <html lang="en" data-bs-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Inflique portfolio showcasing web development, video production, and branding in Ottawa, Ontario.">
+    <title>Inflique — Digital Media, Web Development &amp; Branding</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
@@ -14,266 +15,266 @@
     <link href="./styles/styles.css" rel="stylesheet">
 </head>
 <body>
-    <nav class="navbar md:navbar-expand bg-1 fg-2">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#home">
-        <img src="./images/logo.svg" style="width: 48px;"/>
-    </a>
-    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon" aria-hidden="true"></span>
-    </button>
-    <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
-      <div class="drawer-header">
-        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-      </div>
-      <div class="drawer-body">
-        <ul class="navbar-nav">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#home">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="./portfolio.html">Portfolio</a>
-          </li>
-        </ul>
-      </div>
-    </dialog>
-  </div>
-</nav>
+    <a class="visually-hidden-focusable" href="#main-content">Skip to main content</a>
 
-<header id="home" class="position-relative overflow-hidden">
-    <picture>
-        <source srcset="images/dsc00245-576x576.jpg 576w, images/dsc00245-1152x1152.jpg 1152w" media="(max-width:576px)" sizes="100vw">
-        <source srcset="images/dsc00245-768x768.jpg 768w, images/dsc00245-1536x1152.jpg 1536w" media="(max-width:768px)" sizes="100vw">
-        <source srcset="images/dsc00245-1024x.jpg 1024w, images/dsc00245.jpg 2048w" media="(min-width:769px)" sizes="100vw">
-        <img src="images/dsc00245.jpg" alt="Inflique Hero banner - Porsche 930 Turbo" class="w-100 d-block object-fit-cover" />
-    </picture>
+    <nav class="navbar md:navbar-expand bg-1 fg-2" aria-label="Primary navigation">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#home" aria-label="Inflique Home">
+                <img src="./images/logo.svg" alt="Inflique logo" width="48" height="48">
+            </a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation menu">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+                <div class="drawer-header">
+                    <h2 class="drawer-title fs-5" id="navbarNavLabel">Menu</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close navigation menu"></button>
+                </div>
+                <div class="drawer-body">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./portfolio.html">Portfolio</a>
+                        </li>
+                    </ul>
+                </div>
+            </dialog>
+        </div>
+    </nav>
 
-    <div class="position-absolute top-0 start-0 w-100 h-100 bg-body bg-opacity-30"></div>
+    <header id="home" class="position-relative overflow-hidden">
+        <picture>
+            <source srcset="images/dsc00245-576x576.jpg 576w, images/dsc00245-1152x1152.jpg 1152w" media="(max-width:576px)" sizes="100vw">
+            <source srcset="images/dsc00245-768x768.jpg 768w, images/dsc00245-1536x1152.jpg 1536w" media="(max-width:768px)" sizes="100vw">
+            <source srcset="images/dsc00245-1024x.jpg 1024w, images/dsc00245.jpg 2048w" media="(min-width:769px)" sizes="100vw">
+            <img src="images/dsc00245.jpg" alt="Inflique hero banner featuring a Porsche 930 Turbo" class="w-100 d-block object-fit-cover">
+        </picture>
 
-    <div class="position-absolute top-50 start-50 translate-middle w-100 px-3">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-12 text-center">
-                <h1 class="fs-6xl">
-                    Digital Media<br>That Makes A <mark class="fg-black">Statement</mark>
-                </h1>
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-body bg-opacity-30" aria-hidden="true"></div>
+
+        <div class="position-absolute top-50 start-50 translate-middle w-100 px-3">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 text-center">
+                        <h1 class="fs-6xl tracking-in-contract">
+                            Digital Media<br>That Makes A <mark class="fg-black">Statement</mark>
+                        </h1>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
-</div>
-</header>
+    </header>
 
-<main>
-    <section class="py-12 my-12">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-12 text-center">
-                <h2 class="fs-4xl mb-0">
-                    Express the Uniqueness of<br>Your Brand
-                </h2>
-                <p>
-                    Showcase everything your brand stands for with a few bold choices
-                </p>
-            </div>
-        </div>
-    </div>
-    </section>
-
-    <section class="bg-1 my-12 py-12">
-    <div class="container">
-        <div class="row my-6 justify-content-center">
-            <div class="col-12 col-md-6 text-center">
-                <h2 class="fs-4xl">
-                    Gallery
-                </h2>
-            </div>
-        </div>
-        <div id="gallery" class="carousel slide" data-bs-ends="stop" style="--bs-carousel-items: 2; --bs-carousel-items-gap: 0.5rem;">
-                <div class="carousel-inner rounded-5">  
-                    <div class="carousel-item active">
-                        <picture>
-                            <source srcset="images/starting-576x.jpg 576w, images/starting-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
-                            <source srcset="images/starting-768x.jpg 768w, images/starting-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
-                            <source srcset="images/starting.jpg 3840w" media="(min-width:769px)" sizes="50vw">
-                            <img src="./images/starting.jpg" class="d-block w-100 rounded-5" alt="A steampunk starry starting screen overlay by Inflique">
-                        </picture>
+    <main id="main-content" tabindex="-1">
+        <section class="py-12 my-12" aria-labelledby="brand-heading">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 text-center">
+                        <h2 id="brand-heading" class="fs-4xl mb-0">
+                            Express the Uniqueness of<br>Your Brand
+                        </h2>
+                        <p>
+                            Showcase everything your brand stands for with a few bold choices
+                        </p>
                     </div>
-                    <div class="carousel-item">
-                        <picture>
-                            <source srcset="images/brb-screen-576x.jpg 576w, images/brb-screen-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
-                            <source srcset="images/brb-screen-768x.jpg 768w, images/brb-screen-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
-                            <source srcset="images/brb-screen.jpg 1920w" media="(min-width:769px)" sizes="50vw">
-                            <img src="./images/brb-screen.jpg" class="d-block w-100 rounded-5" alt="A futuristic be right back screen overlay by Inflique">
-                        </picture>
-                    </div>
-                    <div class="carousel-item">
-                        <picture>
-                            <source srcset="images/ending-576x.jpg 576w, images/ending-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
-                            <source srcset="images/ending-768x.jpg 768w, images/ending-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
-                            <source srcset="images/ending.jpg 3840w" media="(min-width:769px)" sizes="50vw">
-                            <img src="./images/ending.jpg" class="d-block w-100 rounded-5" alt="A cyberpunk-themed ending soon overlay by Inflique">
-                        </picture>
-                    </div>
-                    <div class="carousel-item">
-                        <picture>
-                            <source srcset="images/offline-576x.jpg 576w, images/offline-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
-                            <source srcset="images/offline-768x.jpg 768w, images/offline-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
-                            <source srcset="images/offline.jpg 3840w" media="(min-width:769px)" sizes="50vw">
-                            <img src="./images/offline.jpg" class="d-block w-100 rounded-5" alt="A starry oriental offline screen by Inflique">
-                        </picture>
-                    </div>
-                    <div class="carousel-item">
-                        <picture>
-                            <source srcset="images/stinger-static-576x.jpg 576w, images/stinger-static-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
-                            <source srcset="images/stinger-static-768x.jpg 768w, images/stinger-static-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
-                            <source srcset="images/stinger-static.jpg 1920w" media="(min-width:769px)" sizes="50vw">
-                            <img src="./images/stinger-static.jpg" class="d-block w-100 rounded-5" alt="A starry oriental offline screen by Inflique">
-                        </picture>
-                    </div>
-                    <div class="carousel-item">
-                        <picture>
-                            <source srcset="images/nekrolina-chat-576x.jpg 576w, images/nekrolina-chat-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
-                            <source srcset="images/nekrolina-chat-768x.jpg 768w, images/nekrolina-chat-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
-                            <source srcset="images/nekrolina-chat.jpg 1920w" media="(min-width:769px)" sizes="50vw">
-                            <img src="./images/nekrolina-chat.jpg" class="d-block w-100 rounded-5" alt="A starry oriental offline screen by Inflique">
-                        </picture>
-                    </div>
-                </div>
-                <div>
-                    <button class="btn-icon btn-sm" type="button" data-bs-target="#gallery" data-bs-slide="prev">
-                    <span class="carousel-icon-prev" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="btn-icon btn-sm" type="button" data-bs-target="#gallery" data-bs-slide="next">
-                    <span class="carousel-icon-next" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
-                    </button>
-                </div>
-                </div>
-    </div>
-    </section>
-
-    <section class="my-12 py-12">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-12 text-center">
-                    <h2 class="fs-4xl">
-                        Media Types
-                    </h2>
                 </div>
             </div>
-            <div class="row my-9 g-6 justify-content-center align-items-center">
-                <div class="col-12 lg:col-5 lg:order-last">
-                    <picture>
+        </section>
+
+        <section class="bg-1 my-12 py-12" aria-labelledby="gallery-heading">
+            <div class="container">
+                <div class="row my-6 justify-content-center">
+                    <div class="col-12 col-md-6 text-center">
+                        <h2 id="gallery-heading" class="fs-4xl">
+                            Gallery
+                        </h2>
+                    </div>
+                </div>
+                <div id="gallery" class="carousel slide" role="region" aria-roledescription="carousel" aria-label="Featured media gallery" data-bs-ends="stop" style="--bs-carousel-items: 2; --bs-carousel-items-gap: 0.5rem;">
+                    <div class="carousel-inner rounded-5">
+                        <div class="carousel-item active">
+                            <picture>
+                                <source srcset="images/starting-576x.jpg 576w, images/starting-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
+                                <source srcset="images/starting-768x.jpg 768w, images/starting-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
+                                <source srcset="images/starting.jpg 3840w" media="(min-width:769px)" sizes="50vw">
+                                <img src="./images/starting.jpg" class="d-block w-100 rounded-5" alt="Steampunk starry starting screen overlay by Inflique">
+                            </picture>
+                        </div>
+                        <div class="carousel-item">
+                            <picture>
+                                <source srcset="images/brb-screen-576x.jpg 576w, images/brb-screen-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
+                                <source srcset="images/brb-screen-768x.jpg 768w, images/brb-screen-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
+                                <source srcset="images/brb-screen.jpg 1920w" media="(min-width:769px)" sizes="50vw">
+                                <img src="./images/brb-screen.jpg" class="d-block w-100 rounded-5" alt="Futuristic be right back screen overlay by Inflique">
+                            </picture>
+                        </div>
+                        <div class="carousel-item">
+                            <picture>
+                                <source srcset="images/ending-576x.jpg 576w, images/ending-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
+                                <source srcset="images/ending-768x.jpg 768w, images/ending-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
+                                <source srcset="images/ending.jpg 3840w" media="(min-width:769px)" sizes="50vw">
+                                <img src="./images/ending.jpg" class="d-block w-100 rounded-5" alt="Cyberpunk-themed ending soon overlay by Inflique">
+                            </picture>
+                        </div>
+                        <div class="carousel-item">
+                            <picture>
+                                <source srcset="images/offline-576x.jpg 576w, images/offline-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
+                                <source srcset="images/offline-768x.jpg 768w, images/offline-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
+                                <source srcset="images/offline.jpg 3840w" media="(min-width:769px)" sizes="50vw">
+                                <img src="./images/offline.jpg" class="d-block w-100 rounded-5" alt="Starry oriental offline screen by Inflique">
+                            </picture>
+                        </div>
+                        <div class="carousel-item">
+                            <picture>
+                                <source srcset="images/stinger-static-576x.jpg 576w, images/stinger-static-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
+                                <source srcset="images/stinger-static-768x.jpg 768w, images/stinger-static-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
+                                <source srcset="images/stinger-static.jpg 1920w" media="(min-width:769px)" sizes="50vw">
+                                <img src="./images/stinger-static.jpg" class="d-block w-100 rounded-5" alt="Static transition stinger graphic by Inflique">
+                            </picture>
+                        </div>
+                        <div class="carousel-item">
+                            <picture>
+                                <source srcset="images/nekrolina-chat-576x.jpg 576w, images/nekrolina-chat-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
+                                <source srcset="images/nekrolina-chat-768x.jpg 768w, images/nekrolina-chat-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
+                                <source srcset="images/nekrolina-chat.jpg 1920w" media="(min-width:769px)" sizes="50vw">
+                                <img src="./images/nekrolina-chat.jpg" class="d-block w-100 rounded-5" alt="Nekrolina stream chat overlay design by Inflique">
+                            </picture>
+                        </div>
+                    </div>
+                    <div>
+                        <button class="btn-icon btn-sm" type="button" data-bs-target="#gallery" data-bs-slide="prev" aria-label="Previous slide">
+                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                        </button>
+                        <button class="btn-icon btn-sm" type="button" data-bs-target="#gallery" data-bs-slide="next" aria-label="Next slide">
+                            <span class="carousel-icon-next" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="my-12 py-12" aria-labelledby="media-types-heading">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 text-center">
+                        <h2 id="media-types-heading" class="fs-4xl">
+                            Media Types
+                        </h2>
+                    </div>
+                </div>
+                <div class="row my-9 g-6 justify-content-center align-items-center">
+                    <div class="col-12 lg:col-5 lg:order-last">
+                        <picture>
                             <source srcset="images/three-star-media-576x.jpg 576w, images/three-star-media-1152x.jpg 1152w" media="(max-width:576px)" sizes="100vw">
                             <source srcset="images/three-star-media-768x.jpg 768w, images/three-star-media-1536x.jpg 1536w" media="(max-width:768px)" sizes="100vw">
                             <source srcset="images/three-star-media.jpg 1838w" media="(min-width:769px)" sizes="50vw">
-                            <img src="./images/three-star-media.jpg" class="d-block w-100 rounded-5" alt="A starry oriental offline screen by Inflique">
-                    </picture>
+                            <img src="./images/three-star-media.jpg" class="d-block w-100 rounded-5" alt="Website homepage design sample by Inflique">
+                        </picture>
+                    </div>
+                    <div class="col-12 lg:col-5">
+                        <h3 class="fs-2xl">
+                            Web Development
+                        </h3>
+                        <p>
+                            I build responsive, accessible websites from the ground up using clean HTML, modern CSS, and front-end frameworks. Every layout is structured to adapt smoothly across desktop, tablet, and mobile viewports without sacrificing visual identity.
+                        </p>
+                        <a href="./portfolio.html" class="theme-primary btn-outline" aria-label="Explore Web Development portfolio">
+                            Explore
+                            <svg xmlns="http://www.w3.org/2000/svg" class="bi ms-1" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+                            </svg>
+                        </a>
+                    </div>
                 </div>
-                <div class="col-12 lg:col-5">
-                    <h3 class="fs-2xl">
-                        Web Development
-                    </h3>
-                    <p>
-                        I build responsive, accessible websites from the ground up using clean HTML, modern CSS, and front-end frameworks. Every layout is structured to adapt smoothly across desktop, tablet, and mobile viewports without sacrificing visual identity.
-                    </p>
-                    <button type="button" class="theme-primary btn-outline">
-                        Explore
-                        <svg xmlns="http://www.w3.org/2000/svg" class="bi ms-1" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
-                            <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
-                        </svg>
-                    </button>
-                </div>
-            </div>
-            <div class="row my-9 g-6 justify-content-center align-items-center">
-                <div class="col-12 lg:col-5">
-                    <picture>
+                <div class="row my-9 g-6 justify-content-center align-items-center">
+                    <div class="col-12 lg:col-5">
+                        <picture>
                             <source srcset="images/big-ron-576x.jpg 576w, images/big-ron-1152x.jpg 1152w" media="(max-width:576px)" sizes="100vw">
                             <source srcset="images/big-ron-768x.jpg 768w" media="(max-width:768px)" sizes="100vw">
                             <source srcset="images/big-ron.jpg 1197w" media="(min-width:769px)" sizes="50vw">
-                            <img src="./images/big-ron.jpg" class="d-block w-100 rounded-5" alt="A starry oriental offline screen by Inflique">
-                    </picture>
+                            <img src="./images/big-ron.jpg" class="d-block w-100 rounded-5" alt="Screenshot from a video production project by Inflique">
+                        </picture>
+                    </div>
+                    <div class="col-12 lg:col-5">
+                        <h3 class="fs-2xl">
+                            Video Production
+                        </h3>
+                        <p>
+                            I create videos with professional lighting, audio, and editing. Through lessons learned making YouTube videos, I focus on pacing and visual rhythm to create a flow that feels natural.
+                        </p>
+                        <a href="./portfolio.html" class="theme-primary btn-outline" aria-label="Explore Video Production portfolio">
+                            Explore
+                            <svg xmlns="http://www.w3.org/2000/svg" class="bi ms-1" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+                            </svg>
+                        </a>
+                    </div>
                 </div>
-                <div class="col-12 lg:col-5">
-                    <h3 class="fs-2xl">
-                        Video Production
-                    </h3>
-                    <p>
-                        I create videos with professional lighting, audio, and editing. Through lessons learned making YouTube videos, I focus on pacing and visual rhythm to create a flow that feels natural.
-                    </p>
-                    <button type="button" class="theme-primary btn-outline">
-                        Explore
-                        <svg xmlns="http://www.w3.org/2000/svg" class="bi ms-1" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
-                            <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
-                        </svg>
-                    </button>
-                </div>
-            </div>
-            <div class="row my-9 g-6 justify-content-center align-items-center">
-                <div class="col-12 lg:col-5 lg:order-last">
-                    <picture>
+                <div class="row my-9 g-6 justify-content-center align-items-center">
+                    <div class="col-12 lg:col-5 lg:order-last">
+                        <picture>
                             <source srcset="images/branding-576x.jpg 576w, images/branding-1152x.jpg 1152w" media="(max-width:576px)" sizes="100vw">
                             <source srcset="images/branding-768x.jpg 768w" media="(max-width:768px)" sizes="100vw">
                             <source srcset="images/branding.jpg 1218w" media="(min-width:769px)" sizes="50vw">
-                            <img src="./images/branding.jpg" class="d-block w-100 rounded-5" alt="A starry oriental offline screen by Inflique">
-                    </picture>
-                </div>
-                <div class="col-12 lg:col-5">
-                    <h3 class="fs-2xl">
-                        Branding
-                    </h3>
-                    <p>
-                        I develop cohesive visual identities that communicate a clear, memorable personality across every touchpoint. My goal is to translate a project's core values into a distinct aesthetic that resonates with its audience.
-                    </p>
-                    <button type="button" class="theme-primary btn-outline">
-                        Explore
-                        <svg xmlns="http://www.w3.org/2000/svg" class="bi ms-1" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
-                            <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
-                        </svg>
-                    </button>
+                            <img src="./images/branding.jpg" class="d-block w-100 rounded-5" alt="Branding identity project showcase by Inflique">
+                        </picture>
+                    </div>
+                    <div class="col-12 lg:col-5">
+                        <h3 class="fs-2xl">
+                            Branding
+                        </h3>
+                        <p>
+                            I develop cohesive visual identities that communicate a clear, memorable personality across every touchpoint. My goal is to translate a project's core values into a distinct aesthetic that resonates with its audience.
+                        </p>
+                        <a href="./portfolio.html" class="theme-primary btn-outline" aria-label="Explore Branding portfolio">
+                            Explore
+                            <svg xmlns="http://www.w3.org/2000/svg" class="bi ms-1" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+                            </svg>
+                        </a>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
-</main>
+        </section>
+    </main>
 
-<footer>
-    <section class="bg-1 mt-12 py-12">
-    <div class="container">
-        <div class="row g-6 justify-content-center">
-            <div class="col-6 md:col-5">
-                <h2 class="fg-primary">
-                    INFLIQUE
-                </h2>
+    <footer class="bg-1 mt-12 py-12" aria-label="Site footer">
+        <div class="container">
+            <div class="row g-6 justify-content-center">
+                <div class="col-6 md:col-5">
+                    <p class="fg-primary fs-2 fw-bold mb-0">
+                        INFLIQUE
+                    </p>
+                </div>
+                <div class="col-6 md:col-2">
+                    <nav aria-label="Footer navigation">
+                        <ul class="list-unstyled mb-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./portfolio.html">Portfolio</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-12 md:col-3">
+                    <address class="mb-0">
+                        1385 Woodroffe Ave<br>
+                        Ottawa, ON K2G 1V8<br>
+                        <a href="mailto:mattjonahmalacaman@gmail.com">mattjonahmalacaman@gmail.com</a><br>
+                        <a href="tel:+15147068154">(514) 706-8154</a>
+                    </address>
+                </div>
             </div>
-            <div class="col-6 md:col-2">
-                <ul>
-                <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#home">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="./portfolio.html">Portfolio</a>
-                </li>
-                </ul>
-            </div>
-            <div class="col-12 md:col-3">
-                <address>
-                1385 Woodroffe Ave<br>
-                Ottawa, ON K2G 1V8<br>
-                <a href="mailto:mattjonahmalacaman@gmail.com">mattjonahmalacaman@gmail.com</a><br>
-                <a href="tel:+15147068154">(514) 706-8154</a>
-                </address>
+            <div class="mt-12 text-center">
+                <p class="mb-0">
+                    Copyright Inflique, 2026
+                </p>
             </div>
         </div>
-        <div class="mt-12 text-center">
-            <p>
-                Copyright Inflique, 2026
-            </p>
-        </div>
-    </div>
-    </section>
-</footer>
+    </footer>
 </body>
 </html>
