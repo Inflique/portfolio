@@ -46,18 +46,150 @@
     <picture>
         <source srcset="images/hero-768.jpg" media="(max-width: 768px)">
         <source srcset="images/hero-1200.jpg" media="(max-width: 1200px)">
-        <img src="images/DSC00245.jpg" alt="Inflique Hero banner - Porsche 930 Turbo" class="w-100 d-block object-fit-cover">
+        <img src="images/dsc00245.jpg" alt="Inflique Hero banner - Porsche 930 Turbo" class="w-100 d-block object-fit-cover">
     </picture>
 
     <!-- Subtle dark layer for readable text -->
-    <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50"></div>
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-body bg-opacity-30"></div>
 
     <!-- Centered content inside standard Bootstrap container -->
-    <div class="position-absolute top-50 start-50 translate-middle w-100 z-1">
-        <div class="container text-white">
-            <h1 class="fs-3xl">Digital Media That Makes A Statement</h1>
+    <div class="position-absolute top-50 start-50 translate-middle w-100 px-3">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-6 text-center">
+                <h1 class="fs-6xl mb-0">
+                    Digital Media<br>That Makes A <mark class="bg-danger fg-black">Statement</mark>
+                </h1>
+            </div>
         </div>
     </div>
+</div>
 </header>
+
+<main>
+    <section class="py-12 my-12">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-6 text-center">
+                <h2 class="fs-4xl mb-0">
+                    Express the Uniqueness of<br>Your Brand
+                </h2>
+                <p>
+                    Showcase everything your brand stands for with a few bold choices
+                </p>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <section class="bg-2 my-12 py-12">
+    <div class="container">
+        <div class="row my-6 justify-content-center">
+            <div class="col-12 col-md-6 text-center">
+                <h2 class="fs-4xl">
+                    Gallery
+                </h2>
+            </div>
+        </div>
+        <div id="gallery" class="carousel carousel-overlay slide" style="--bs-carousel-items: 3; --bs-carousel-items-gap: 1rem;">
+                <div class="carousel-inner rounded-5">
+                    <div class="carousel-item active">
+                    <img src="./images/starting.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="./images/brb-screen.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="./images/ending.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="./images/offline.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="./images/stinger-static.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="./images/nekrolina-chat.jpg" class="d-block w-100" alt="...">
+                    </div>
+                </div>
+                <div class="carousel-overlay-controls">
+                    <div>
+                    <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#gallery" data-bs-slide="prev">
+                        <span class="carousel-icon-prev" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#gallery" data-bs-slide="next">
+                        <span class="carousel-icon-next" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                    </div>
+                    <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#gallery" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#gallery" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#gallery" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                </div>
+                </div>
+    </div>
+    </section>
+
+    <section class="my-12 py-12">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-6 text-center">
+                    <h2 class="fs-4xl">
+                        Media Types
+                    </h2>
+                </div>
+            </div>
+            <div class="row my-6 justify-content-center">
+                <div class="col-4">
+                    <h3 class="fs-2xl">
+                        Web Development
+                    </h3>
+                    <p>
+                        I build responsive, accessible websites from the ground up using clean HTML, modern CSS, and front-end frameworks. Every layout is structured to adapt smoothly across desktop, tablet, and mobile viewports without sacrificing visual identity.
+                    </p>
+                </div>
+                <div class="col-4">
+                    <picture>
+                        <img>
+                    </picture>
+                </div>
+            </div>
+            <div class="row my-6 justify-content-center">
+                <div class="col-4">
+                    <picture>
+                        <img>
+                    </picture>
+                </div>
+                <div class="col-4">
+                    <h3 class="fs-2xl">
+                        Motion Graphics
+                    </h3>
+                    <p>
+                        I bring static visuals to life through purposeful animation, typography, and smooth transitions. As seen on previous overlays I have worked on, I focus on pacing and visual rhythm to create a flow that feels natural.
+                    </p>
+                </div>
+            </div>
+            <div class="row my-6 justify-content-center">
+                <div class="col-4">
+                    <h3 class="fs-2xl">
+                        Branding
+                    </h3>
+                    <p>
+                        I develop cohesive visual identities that communicate a clear, memorable personality across every touchpoint. My goal is to translate a project's core values into a distinct aesthetic that resonates with its audience.
+                    </p>
+                </div>
+                <div class="col-4">
+                    <picture>
+                        <img>
+                    </picture>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
 </body>
 </html>
