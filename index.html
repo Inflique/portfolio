@@ -43,9 +43,10 @@
 
 <header id="home" class="position-relative overflow-hidden">
     <picture>
-        <source srcset="images/hero-768.jpg" media="(max-width: 768px)">
-        <source srcset="images/hero-1200.jpg" media="(max-width: 1200px)">
-        <img src="images/dsc00245.jpg" alt="Inflique Hero banner - Porsche 930 Turbo" class="w-100 d-block object-fit-cover">
+        <source srcset="images/dsc00245-576x576.jpg 576w, images/dsc00245-1152x1152.jpg 1152w" media="(max-width:576px)" sizes="100vw">
+        <source srcset="images/dsc00245-768x768.jpg 768w, images/dsc00245-1536x1152.jpg 1536w" media="(max-width:768px)" sizes="100vw">
+        <source srcset="images/dsc00245-1024x.jpg 1024w, images/dsc00245.jpg 2048w" media="(min-width:769px)" sizes="100vw">
+        <img src="images/dsc00245.jpg" alt="Inflique Hero banner - Porsche 930 Turbo" class="w-100 d-block object-fit-cover" />
     </picture>
 
     <div class="position-absolute top-0 start-0 w-100 h-100 bg-body bg-opacity-30"></div>
@@ -91,22 +92,52 @@
         <div id="gallery" class="carousel slide" data-bs-ends="stop" style="--bs-carousel-items: 2; --bs-carousel-items-gap: 0.5rem;">
                 <div class="carousel-inner rounded-5">  
                     <div class="carousel-item active">
-                    <img src="./images/starting.jpg" class="d-block w-100 rounded-5" alt="...">
+                        <picture>
+                            <source srcset="images/starting-576x.jpg 576w, images/starting-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
+                            <source srcset="images/starting-768x.jpg 768w, images/starting-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
+                            <source srcset="images/starting.jpg 3840w" media="(min-width:769px)" sizes="50vw">
+                            <img src="./images/starting.jpg" class="d-block w-100 rounded-5" alt="A steampunk starry starting screen overlay by Inflique">
+                        </picture>
                     </div>
                     <div class="carousel-item">
-                    <img src="./images/brb-screen.jpg" class="d-block w-100 rounded-5" alt="...">
+                        <picture>
+                            <source srcset="images/brb-screen-576x.jpg 576w, images/brb-screen-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
+                            <source srcset="images/brb-screen-768x.jpg 768w, images/brb-screen-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
+                            <source srcset="images/brb-screen.jpg 1920w" media="(min-width:769px)" sizes="50vw">
+                            <img src="./images/brb-screen.jpg" class="d-block w-100 rounded-5" alt="A futuristic be right back screen overlay by Inflique">
+                        </picture>
                     </div>
                     <div class="carousel-item">
-                    <img src="./images/ending.jpg" class="d-block w-100 rounded-5" alt="...">
+                        <picture>
+                            <source srcset="images/ending-576x.jpg 576w, images/ending-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
+                            <source srcset="images/ending-768x.jpg 768w, images/ending-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
+                            <source srcset="images/ending.jpg 3840w" media="(min-width:769px)" sizes="50vw">
+                            <img src="./images/ending.jpg" class="d-block w-100 rounded-5" alt="A cyberpunk-themed ending soon overlay by Inflique">
+                        </picture>
                     </div>
                     <div class="carousel-item">
-                    <img src="./images/offline.jpg" class="d-block w-100 rounded-5" alt="...">
+                        <picture>
+                            <source srcset="images/offline-576x.jpg 576w, images/offline-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
+                            <source srcset="images/offline-768x.jpg 768w, images/offline-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
+                            <source srcset="images/offline.jpg 3840w" media="(min-width:769px)" sizes="50vw">
+                            <img src="./images/offline.jpg" class="d-block w-100 rounded-5" alt="A starry oriental offline screen by Inflique">
+                        </picture>
                     </div>
                     <div class="carousel-item">
-                    <img src="./images/stinger-static.jpg" class="d-block w-100 rounded-5" alt="...">
+                        <picture>
+                            <source srcset="images/stinger-static-576x.jpg 576w, images/stinger-static-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
+                            <source srcset="images/stinger-static-768x.jpg 768w, images/stinger-static-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
+                            <source srcset="images/stinger-static.jpg 1920w" media="(min-width:769px)" sizes="50vw">
+                            <img src="./images/stinger-static.jpg" class="d-block w-100 rounded-5" alt="A starry oriental offline screen by Inflique">
+                        </picture>
                     </div>
                     <div class="carousel-item">
-                    <img src="./images/nekrolina-chat.jpg" class="d-block w-100 rounded-5" alt="...">
+                        <picture>
+                            <source srcset="images/nekrolina-chat-576x.jpg 576w, images/nekrolina-chat-1152x.jpg 1152w" media="(max-width:576px)" sizes="50vw">
+                            <source srcset="images/nekrolina-chat-768x.jpg 768w, images/nekrolina-chat-1536x.jpg 1536w" media="(max-width:768px)" sizes="50vw">
+                            <source srcset="images/nekrolina-chat.jpg 1920w" media="(min-width:769px)" sizes="50vw">
+                            <img src="./images/nekrolina-chat.jpg" class="d-block w-100 rounded-5" alt="A starry oriental offline screen by Inflique">
+                        </picture>
                     </div>
                 </div>
                 <div>
@@ -135,7 +166,10 @@
             <div class="row my-9 g-6 justify-content-center align-items-center">
                 <div class="col-12 lg:col-5 lg:order-last">
                     <picture>
-                        <img class="d-block w-100" src="./images/three-star-media.jpg">
+                            <source srcset="images/three-star-media-576x.jpg 576w, images/three-star-media-1152x.jpg 1152w" media="(max-width:576px)" sizes="100vw">
+                            <source srcset="images/three-star-media-768x.jpg 768w, images/three-star-media-1536x.jpg 1536w" media="(max-width:768px)" sizes="100vw">
+                            <source srcset="images/three-star-media.jpg 1838w" media="(min-width:769px)" sizes="50vw">
+                            <img src="./images/three-star-media.jpg" class="d-block w-100 rounded-5" alt="A starry oriental offline screen by Inflique">
                     </picture>
                 </div>
                 <div class="col-12 lg:col-5">
@@ -156,7 +190,10 @@
             <div class="row my-9 g-6 justify-content-center align-items-center">
                 <div class="col-12 lg:col-5">
                     <picture>
-                        <img class="d-block w-100" src="./images/big-ron.jpg">
+                            <source srcset="images/big-ron-576x.jpg 576w, images/big-ron-1152x.jpg 1152w" media="(max-width:576px)" sizes="100vw">
+                            <source srcset="images/big-ron-768x.jpg 768w" media="(max-width:768px)" sizes="100vw">
+                            <source srcset="images/big-ron.jpg 1197w" media="(min-width:769px)" sizes="50vw">
+                            <img src="./images/big-ron.jpg" class="d-block w-100 rounded-5" alt="A starry oriental offline screen by Inflique">
                     </picture>
                 </div>
                 <div class="col-12 lg:col-5">
@@ -177,7 +214,10 @@
             <div class="row my-9 g-6 justify-content-center align-items-center">
                 <div class="col-12 lg:col-5 lg:order-last">
                     <picture>
-                        <img class="d-block w-100" src="./images/branding.jpg">
+                            <source srcset="images/branding-576x.jpg 576w, images/branding-1152x.jpg 1152w" media="(max-width:576px)" sizes="100vw">
+                            <source srcset="images/branding-768x.jpg 768w" media="(max-width:768px)" sizes="100vw">
+                            <source srcset="images/branding.jpg 1218w" media="(min-width:769px)" sizes="50vw">
+                            <img src="./images/branding.jpg" class="d-block w-100 rounded-5" alt="A starry oriental offline screen by Inflique">
                     </picture>
                 </div>
                 <div class="col-12 lg:col-5">

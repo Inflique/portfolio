@@ -11,7 +11,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-    <script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
     <link href="./styles/styles.css" rel="stylesheet">
 </head>
 <body>
@@ -44,8 +43,9 @@
 
 <header id="home" class="position-relative overflow-hidden">
     <picture>
-        <source srcset="images/hero-768.jpg" media="(max-width: 768px)">
-        <source srcset="images/hero-1200.jpg" media="(max-width: 1200px)">
+        <source srcset="images/dsc00245-576x576.jpg 576w, images/dsc00245-1152x1152.jpg 1152w" media="(max-width:576px)" sizes="100vw">
+        <source srcset="images/dsc00245-768x768.jpg 768w, images/dsc00245-1536x1152.jpg 1536w" media="(max-width:768px)" sizes="100vw">
+        <source srcset="images/dsc00245-1024x.jpg 1024w, images/dsc00245.jpg 2048w" media="(min-width:769px)" sizes="100vw">
         <img src="images/dsc00245.jpg" alt="Inflique Hero banner - Porsche 930 Turbo" class="w-100 d-block object-fit-cover">
     </picture>
 
@@ -80,7 +80,7 @@
             <div class="col-6 md:col-2">
                 <ul>
                 <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="./portfolio.html">Portfolio</a>
@@ -104,5 +104,7 @@
     </div>
     </section>
 </footer>
+
+<script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
 </body>
 </html>
