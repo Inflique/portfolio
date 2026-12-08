@@ -1,3 +1,29 @@
+:root {
+    --primary: #dc3545;
+
+    --bs-primary: var(--primary);
+    --theme-primary: var(--primary);
+}
+
+.fg-primary {
+    color: var(--primary);
+}
+
+.theme-primary {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.theme-primary:hover {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: #000;
+}
+
+mark {
+    background-color: var(--primary);
+}
+
 body {
     font-family: "Instrument Sans", sans-serif;
 }

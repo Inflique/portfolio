@@ -14,9 +14,11 @@
     <link href="./styles/styles.css" rel="stylesheet">
 </head>
 <body>
-    <nav class="navbar sm:navbar-expand bg-1 fg-2">
+    <nav class="navbar md:navbar-expand bg-1 fg-2">
   <div class="container-fluid">
-    <a class="navbar-brand" href="#">Navbar</a>
+    <a class="navbar-brand" href="#home">
+        <img src="./images/logo.svg" style="width: 48px;"/>
+    </a>
     <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon" aria-hidden="true"></span>
     </button>
@@ -28,13 +30,10 @@
       <div class="drawer-body">
         <ul class="navbar-nav">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Home</a>
+            <a class="nav-link active" aria-current="page" href="#home">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#">Portfolio</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">Contact</a>
+            <a class="nav-link" href="./portfolio.html">Portfolio</a>
           </li>
         </ul>
       </div>
@@ -42,23 +41,21 @@
   </div>
 </nav>
 
-<header class="position-relative overflow-hidden">
+<header id="home" class="position-relative overflow-hidden">
     <picture>
         <source srcset="images/hero-768.jpg" media="(max-width: 768px)">
         <source srcset="images/hero-1200.jpg" media="(max-width: 1200px)">
         <img src="images/dsc00245.jpg" alt="Inflique Hero banner - Porsche 930 Turbo" class="w-100 d-block object-fit-cover">
     </picture>
 
-    <!-- Subtle dark layer for readable text -->
     <div class="position-absolute top-0 start-0 w-100 h-100 bg-body bg-opacity-30"></div>
 
-    <!-- Centered content inside standard Bootstrap container -->
     <div class="position-absolute top-50 start-50 translate-middle w-100 px-3">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-12 text-center">
                 <h1 class="fs-6xl">
-                    Digital Media<br>That Makes A <mark class="bg-primary fg-black">Statement</mark>
+                    Digital Media<br>That Makes A <mark class="fg-black">Statement</mark>
                 </h1>
             </div>
         </div>
@@ -82,7 +79,7 @@
     </div>
     </section>
 
-    <section class="bg-2 my-12 py-12">
+    <section class="bg-1 my-12 py-12">
     <div class="container">
         <div class="row my-6 justify-content-center">
             <div class="col-12 col-md-6 text-center">
@@ -91,43 +88,36 @@
                 </h2>
             </div>
         </div>
-        <div id="gallery" class="carousel carousel-overlay slide" style="--bs-carousel-items: 3; --bs-carousel-items-gap: 1rem;">
-                <div class="carousel-inner rounded-5">
+        <div id="gallery" class="carousel slide" data-bs-ends="stop" style="--bs-carousel-items: 2; --bs-carousel-items-gap: 0.5rem;">
+                <div class="carousel-inner rounded-5">  
                     <div class="carousel-item active">
-                    <img src="./images/starting.jpg" class="d-block w-100" alt="...">
+                    <img src="./images/starting.jpg" class="d-block w-100 rounded-5" alt="...">
                     </div>
                     <div class="carousel-item">
-                    <img src="./images/brb-screen.jpg" class="d-block w-100" alt="...">
+                    <img src="./images/brb-screen.jpg" class="d-block w-100 rounded-5" alt="...">
                     </div>
                     <div class="carousel-item">
-                    <img src="./images/ending.jpg" class="d-block w-100" alt="...">
+                    <img src="./images/ending.jpg" class="d-block w-100 rounded-5" alt="...">
                     </div>
                     <div class="carousel-item">
-                    <img src="./images/offline.jpg" class="d-block w-100" alt="...">
+                    <img src="./images/offline.jpg" class="d-block w-100 rounded-5" alt="...">
                     </div>
                     <div class="carousel-item">
-                    <img src="./images/stinger-static.jpg" class="d-block w-100" alt="...">
+                    <img src="./images/stinger-static.jpg" class="d-block w-100 rounded-5" alt="...">
                     </div>
                     <div class="carousel-item">
-                    <img src="./images/nekrolina-chat.jpg" class="d-block w-100" alt="...">
+                    <img src="./images/nekrolina-chat.jpg" class="d-block w-100 rounded-5" alt="...">
                     </div>
                 </div>
-                <div class="carousel-overlay-controls">
-                    <div>
-                    <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#gallery" data-bs-slide="prev">
-                        <span class="carousel-icon-prev" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
+                <div>
+                    <button class="btn-icon btn-sm" type="button" data-bs-target="#gallery" data-bs-slide="prev">
+                    <span class="carousel-icon-prev" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
                     </button>
-                    <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#gallery" data-bs-slide="next">
-                        <span class="carousel-icon-next" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
+                    <button class="btn-icon btn-sm" type="button" data-bs-target="#gallery" data-bs-slide="next">
+                    <span class="carousel-icon-next" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
                     </button>
-                    </div>
-                    <div class="carousel-indicators">
-                    <button type="button" data-bs-target="#gallery" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                    <button type="button" data-bs-target="#gallery" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                    <button type="button" data-bs-target="#gallery" data-bs-slide-to="2" aria-label="Slide 3"></button>
-                    </div>
                 </div>
                 </div>
     </div>
@@ -136,14 +126,19 @@
     <section class="my-12 py-12">
         <div class="container">
             <div class="row justify-content-center">
-                <div class="col-12 col-md-6 text-center">
+                <div class="col-12 text-center">
                     <h2 class="fs-4xl">
                         Media Types
                     </h2>
                 </div>
             </div>
-            <div class="row my-6 justify-content-center align-items-center">
-                <div class="col-4">
+            <div class="row my-9 g-6 justify-content-center align-items-center">
+                <div class="col-12 lg:col-5 lg:order-last">
+                    <picture>
+                        <img class="d-block w-100" src="./images/three-star-media.jpg">
+                    </picture>
+                </div>
+                <div class="col-12 lg:col-5">
                     <h3 class="fs-2xl">
                         Web Development
                     </h3>
@@ -157,19 +152,14 @@
                         </svg>
                     </button>
                 </div>
-                <div class="col-4">
-                    <picture>
-                        <img class="d-block w-100" src="./images/three-star-media.jpg">
-                    </picture>
-                </div>
             </div>
-            <div class="row my-6 justify-content-center align-items-center">
-                <div class="col-4">
+            <div class="row my-9 g-6 justify-content-center align-items-center">
+                <div class="col-12 lg:col-5">
                     <picture>
                         <img class="d-block w-100" src="./images/big-ron.jpg">
                     </picture>
                 </div>
-                <div class="col-4">
+                <div class="col-12 lg:col-5">
                     <h3 class="fs-2xl">
                         Video Production
                     </h3>
@@ -184,8 +174,13 @@
                     </button>
                 </div>
             </div>
-            <div class="row my-6 justify-content-center align-items-center">
-                <div class="col-4">
+            <div class="row my-9 g-6 justify-content-center align-items-center">
+                <div class="col-12 lg:col-5 lg:order-last">
+                    <picture>
+                        <img class="d-block w-100" src="./images/branding.jpg">
+                    </picture>
+                </div>
+                <div class="col-12 lg:col-5">
                     <h3 class="fs-2xl">
                         Branding
                     </h3>
@@ -199,15 +194,46 @@
                         </svg>
                     </button>
                 </div>
-                <div class="col-4">
-                    <picture>
-                        <img class="d-block w-100" src="./images/branding.jpg">
-                    </picture>
-                </div>
             </div>
         </div>
     </section>
-
 </main>
+
+<footer>
+    <section class="bg-1 mt-12 py-12">
+    <div class="container">
+        <div class="row g-6 justify-content-center">
+            <div class="col-6 md:col-5">
+                <h2 class="fg-primary">
+                    INFLIQUE
+                </h2>
+            </div>
+            <div class="col-6 md:col-2">
+                <ul>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./portfolio.html">Portfolio</a>
+                </li>
+                </ul>
+            </div>
+            <div class="col-12 md:col-3">
+                <address>
+                1385 Woodroffe Ave<br>
+                Ottawa, ON K2G 1V8<br>
+                <a href="mailto:mattjonahmalacaman@gmail.com">mattjonahmalacaman@gmail.com</a><br>
+                <a href="tel:+15147068154">(514) 706-8154</a>
+                </address>
+            </div>
+        </div>
+        <div class="mt-12 text-center">
+            <p>
+                Copyright Inflique, 2026
+            </p>
+        </div>
+    </div>
+    </section>
+</footer>
 </body>
 </html>
